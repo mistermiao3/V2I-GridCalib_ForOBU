@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>v2i_gridcalib_obu</name>
+  <version>1.0.0</version>
+  <description>OBU node for the V2I-GridCalib project, responsible for feature matching and pose estimation.</description>
+  <maintainer email="your_email@todo.com">Your Name</maintainer>
+  <license>Apache-2.0</license>
+
+  <!--
+    Execution Dependencies: These packages are needed to RUN the code.
+    执行依赖：这些是运行代码时所必需的包。
+  -->
+  <exec_depend>rclpy</exec_depend>                      <!-- The ROS2 client library for Python. | Python版的ROS2客户端库。 -->
+  <exec_depend>sensor_msgs</exec_depend>                <!-- For message types like Image and CameraInfo. | 用于Image和CameraInfo等消息类型。 -->
+  <exec_depend>geometry_msgs</exec_depend>              <!-- For message types like PoseStamped. | 用于PoseStamped等消息类型。 -->
+  <exec_depend>cv_bridge</exec_depend>                  <!-- For converting between ROS Image messages and OpenCV images. | 用于在ROS图像消息和OpenCV图像之间转换。 -->
+  <exec_depend>ros2_numpy</exec_depend>                 <!-- For converting ROS messages (like PointCloud2) to NumPy arrays. | 用于将ROS消息（如PointCloud2）转换为NumPy数组。 -->
+  <exec_depend>v2i_gridcalib_interfaces</exec_depend>   <!-- Our custom action and service definitions. | 我们自定义的Action和服务接口。 -->
+
+  <!-- 
+    Test Dependencies: These are only needed for running tests.
+    测试依赖：仅在运行测试时需要。
+  -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <!-- 
+    This tag declares the build type. For a Python package, it's 'ament_python'.
+    这个标签声明了构建类型。对于Python包，它是'ament_python'。
+  -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
